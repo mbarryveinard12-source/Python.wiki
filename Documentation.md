@@ -1,0 +1,10 @@
+<html><body>
+<!--StartFragment--><h1><strong>Documentation Python – Présentation et explication des commandes</strong></h1><div>Prêt pour le Wiki GitHub</div><h2><strong>1. Introduction</strong></h2><p>Cette documentation présente plusieurs programmes réalisés en Python dans le cadre de l'apprentissage de la programmation.</p><p>L'objectif est de comprendre les instructions de base du langage Python, notamment l'affichage, la saisie utilisateur, les variables, les boucles et la manipulation des chaînes de caractères.</p><h2><strong>2. Programme 1 – Hello World</strong></h2><p><span><strong>Fichier :</strong></span> <code>HelloWorld.py</code></p><p><span><strong>Objectif :</strong></span> Afficher un message à l'écran.</p><h3><strong>Code Python</strong></h3><div><div><pre dir="ltr"><code>print("Hello World! Bisous")</code></pre></div><div></div></div><h3><strong>Explication des commandes</strong></h3><div><div>
+Commande | Utilité
+-- | --
+print() | Affiche un message ou une valeur dans la console.
+"Hello World! Bisous" | Texte que le programme doit afficher.
+
+</div></div><h2><strong>8. Conclusion générale</strong></h2><p>À travers ces cinq programmes, plusieurs notions fondamentales de Python ont été étudiées.</p><p>Les exercices permettent de comprendre progressivement comment :</p><ul><li><div><div><p>Afficher des informations dans une console.</p></div></div></li><li><div><div><p>Récupérer des données saisies par un utilisateur.</p></div></div></li><li><div><div><p>Stocker des informations dans des variables.</p></div></div></li><li><div><div><p>Répéter des instructions avec les boucles <code>for</code> et <code>while</code>.</p></div></div></li><li><div><div><p>Manipuler des chaînes de caractères.</p></div></div></li><li><div><div><p>Effectuer des opérations mathématiques.</p></div></div></li><li><div><div><p>Convertir des données avec la fonction <code>float()</code>.</p></div></div></li></ul><p>Ces bases constituent une première étape importante dans l'apprentissage de la programmation Python.</p><!--EndFragment-->
+</body>
+</html>
